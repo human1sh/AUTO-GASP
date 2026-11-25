@@ -5,7 +5,7 @@
 AUTO-GASP is an automated Python pipeline designed for multi-wavelength astronomical galaxy decomposition and Sérsic profile fitting. It integrates **SExtractor** for automated source detection and segmentation masking with **GALFIT** for single-component (1C) Sérsic profile parameter extraction, diagnostic plotting, and parameter logging.  
 
 ### Motivation & Background
-I originally built this pipeline in mid-2024 to automate the tedious and repetitive process of manually configuring masking parameters and initial guesses when analyzing large samples of galaxies. Having worked extensively with multi-component photometric decomposition of elliptical galaxies across optical Sloan Digital Sky Survey (SDSS) and Dark Energy Camera Legacy Survey (DECaLS) datasets, I wanted a hands-off, robust tool that could handle everything from target masking to post-fit residual diagnostics without sacrificing scientific accuracy.
+I originally built this pipeline in mid-2023 to automate the tedious and repetitive process of manually configuring masking parameters and initial guesses when analyzing large samples of galaxies. Having worked extensively with multi-component photometric decomposition of elliptical galaxies across optical Sloan Digital Sky Survey (SDSS) and Dark Energy Camera Legacy Survey (DECaLS) datasets, I wanted a hands-off, robust tool that could handle everything from target masking to post-fit residual diagnostics without sacrificing scientific accuracy.
 
 ---
 
