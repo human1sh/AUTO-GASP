@@ -6,7 +6,7 @@ import matplotlib as mpl
 warnings.filterwarnings("ignore")
 
 def setup_matplotlib():
-    """Configures global Matplotlib plotting defaults[cite: 1, 5]."""
+    """Configures global Matplotlib plotting defaults."""
     mpl.rcParams['font.size'] = 16
     mpl.rcParams["figure.figsize"] = (11, 7)
     mpl.rcParams['savefig.dpi'] = 600
@@ -32,7 +32,7 @@ def setup_matplotlib():
     mpl.rcParams['ytick.right'] = True
 
 def prepare_work_directory(target_dir, config_dir):
-    """Copies required template files into the target folder[cite: 1, 2]."""
+    """Copies required template files into the target folder."""
     required_files = ['default.sex', 'default.conv', 'default.nnw', 'Custom.param', 'galfit.feedme', 'gal.constraints']
     for f in required_files:
         src_path = os.path.join(config_dir, f)

@@ -56,7 +56,7 @@ def process_galfit_1c_output(work_dir, fold_name, pixel_scale=0.396):
         fig.text(0.5, 1.00, f'{co1_str}', ha='center', fontsize=16, color='black')
         fig.savefig(os.path.join(work_dir, '2.Galfit-decomposition-1C.png'), format='png', bbox_inches='tight')
         print("[3/3] Post-GALFIT 1C Figure and Parameter Logs : Generated")
-        plt.close()
+        plt.close(fig)
         param = ('1C', float(m_re), float(m_n), float(s_cn1), float(lumf1), float(s_me1), float(s_re1)*pixel_scale, float(s_n1))
         with open(param_txt_path, "w") as f:
             f.write("{}\n".format(param))

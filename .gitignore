@@ -6,10 +6,12 @@ data
 *3.APER.fits
 *-imgblock.fits
 galfit.*
+!config/galfit.feedme
 
 # Compiled Python files
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # IDE configurations
 .vscode/

@@ -45,7 +45,7 @@ I originally built this pipeline in mid-2023 to automate the tedious and repetit
 ---
 
 ## Repository Structure and input file requirements
-For the pipeline to process target data correctly, all input subdirectories inside data/ must follow the RD={RA},{DEC} naming convention (where coordinates match the cutout center). Each folder must contain three input FITS files with these exact filenames:
+For the pipeline to process target data correctly, all input subdirectories inside `data/` must follow the `RD={RA},{DEC}` naming convention (where coordinates match the cutout center). Each folder must contain three required input FITS files (`I_image.fits`, `I_weight.fits`, `I_psf.fits`), while `gal-prop.fits` is generated automatically during SExtractor masking:
 
 ```text
 AUTO-GASP/
@@ -131,15 +131,15 @@ pip install numpy matplotlib astropy photutils scipy
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/AUTO-GASP.git
+   git clone https://github.com/human1sh/AUTO-GASP.git
    cd AUTO-GASP
    ```
 
 2. **Verify executable paths:**
-   Check path variables in `src/galfit_runner.py` to match your local installation directory for GALFIT and CFITSIO binaries:
-   ```python
-   galfit_dir = "/path/to/galfit3.0.7d"
-   cfitsio_dir = "/path/to/cfitsio"
+   Ensure `galfit` and `source-extractor` (or `sex`) are on your `PATH`, or export `GALFIT_DIR`, `CFITSIO_DIR`, and `SEXTRACTOR_BIN`:
+   ```bash
+   export GALFIT_DIR="/path/to/galfit3.0.7d"
+   export CFITSIO_DIR="/path/to/cfitsio"
    ```
 
 ---
@@ -168,7 +168,14 @@ python main.py --batch
 | `--dec` | `float` | `None` | Target Declination in decimal degrees (e.g., `12.315`) |
 | `--id` | `int` | `0` | Target index row ID |
 | `--home_dir` | `str` | `os.getcwd()` | Root directory path containing `config/` and `data/` |
+| `--pixel_scale` | `float` | `0.396` | Detector plate scale in arcsec/pixel |
 | `--batch` | `flag` | `False` | Batch process all `RD=*` folders inside `data/` |
+
+Run unit tests (no GALFIT/SExtractor binaries required) with:
+
+```bash
+pytest -v
+```
 
 ---
 
