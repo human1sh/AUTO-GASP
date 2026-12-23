@@ -1,6 +1,6 @@
 # AUTO-GASP
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/) [![Astropy](https://img.shields.io/badge/Astropy-GALFIT%20%2F%20SExtractor-ff6900.svg)](https://www.astropy.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/) [![Astropy](https://img.shields.io/badge/Astropy-GALFIT%20%2F%20SExtractor-ff6900.svg)](https://www.astropy.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Case Study](https://img.shields.io/badge/Case%20Study-human1sh.github.io-d4953a.svg)](https://human1sh.github.io/projects/auto-gasp/)
 
 **Automated 1-Component Sérsic GALFIT & SExtractor Processing Pipeline**
 
