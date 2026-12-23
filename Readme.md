@@ -1,5 +1,7 @@
 # AUTO-GASP
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/) [![Astropy](https://img.shields.io/badge/Astropy-GALFIT%20%2F%20SExtractor-ff6900.svg)](https://www.astropy.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Automated 1-Component Sérsic GALFIT & SExtractor Processing Pipeline**
 
 AUTO-GASP is an automated Python pipeline designed for multi-wavelength astronomical galaxy decomposition and Sérsic profile fitting. It integrates **SExtractor** for automated source detection and segmentation masking with **GALFIT** for single-component (1C) Sérsic profile parameter extraction, diagnostic plotting, and parameter logging.  
